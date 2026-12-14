@@ -57,4 +57,18 @@ visualize relationships among variables, and support interpretation before metar
     
     
     
-    
+
+
+## November 20, 11 am CST
+
+***Practical Lessons Learned from Applying the Meta-Analytic Structural Equation Modeling Framework to Impact Studies***
+
+- Speakers: [Dr. Qi Zhang](https://www.air.org/experts/person/qi-zhang), American Institute for Research (AIR)
+
+- Description: : Meta-analytic structural equation modeling (MASEM) allows researchers to test mediation and path models across studies, and methodological guidance for conducting it is growing. That guidance, however, largely assumes observational research where every variable is measured and every relationship is reported as a correlation. Much less is available for researchers who want to apply MASEM to impact studies. This webinar shares lessons learned from a MASEM of 174 studies examining how teacher professional development affects student achievement through teacher outcomes. We discuss the practical decisions that arise when fitting impact studies into the two-stage MASEM framework, including converting standardized mean differences to correlations and our experience working with both bivariate and semipartial correlations in the same synthesis. We also address the problem that impact studies rarely report correlations between mediators and outcomes, and how to handle dependencies when studies contribute multiple effect sizes or inform some paths in the model but not others. We then share lessons from extending the model to moderated mediation, including handling missing moderator data and setting realistic expectations when testing many moderators with limited power. Our goal is to share what we learned and offer practical guidance for researchers conducting similar work in the future.
+
+- Video Recording
+
+
+    ```         
+    {{< youtube goc77IeASI4 >}}      
