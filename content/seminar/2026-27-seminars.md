@@ -59,7 +59,7 @@ visualize relationships among variables, and support interpretation before metar
     
 
 
-## November 20, 11 am CST - NO THIS IS IT
+## November 20, 11 am CST - NO THIS IS IT!!!
 
 ***Practical Lessons Learned from Applying the Meta-Analytic Structural Equation Modeling Framework to Impact Studies***
 
